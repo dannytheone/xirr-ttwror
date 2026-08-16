@@ -1,0 +1,26 @@
+{
+  "name": "xirr-ttwror",
+  "version": "0.1.0",
+  "description": "XIRR (money-weighted) und TTWROR (zeitgewichtete Rendite) für Portfolios: Newton-Raphson mit Bisektions-Fallback, cashflow-bereinigtes Chain-Linking. Ohne Abhängigkeiten.",
+  "keywords": [
+    "xirr", "ttwror", "irr", "time-weighted-return", "money-weighted-return",
+    "portfolio", "rendite", "finance", "investing", "cashflow"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "README.en.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.0"
+  },
+  "engines": { "node": ">=18" }
+}
